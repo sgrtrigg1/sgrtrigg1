@@ -4,34 +4,12 @@ I'm Roy, a PhD Researcher in Net Zero Maritime Solutions at the University of Li
 
 My research focuses on contributing to a more sustainable future, bringing together technology, data and quantitative research to support the transition towards Net Zero.
 
-🚀 What I'm Working On
-🎓 PhD Research: Net Zero Maritime Solutions – University of Liverpool.
-♻️ Industry Experience: Backend Web Application Developer at CarbonHappyWorld.
-📊 Research & Publication: Exploiting K-Scale Data for Machine Learning – developed using R.
-🪙 Quantitative Finance: Completed Applications of Artificial Intelligence in Quantitative Finance, exploring Artificial Neural Networks (ANNs) and Long Short-Term Memory (LSTM) networks.
-🧠 Areas of Expertise & Interest
-Artificial Intelligence & Machine Learning: Predictive modelling, neural networks, LSTM and applied machine learning.
-Data Science & Analytics: Statistical analysis, data visualisation, data manipulation and quantitative research.
-Mathematics & Economics: BSc (Hons) background in mathematical and economic methods.
-Software Development: Backend web applications, database design, APIs and Python development.
-Research & Technical Communication: R, LaTeX, statistical methods and scientific writing.
-Sustainability: Net Zero, maritime decarbonisation and data-driven environmental solutions.
-🤝 Let's Collaborate!
-
 I'm always keen to connect and collaborate on projects involving:
 
 AI, machine learning and data science.
 Net Zero, sustainability and maritime innovation.
 Mathematical modelling and quantitative research.
 Backend development and data-driven applications.
-
-I'm passionate about sharing knowledge, building connections and exploring how technology can solve meaningful real-world problems.
-
-🏋️ Beyond the Code
-
-Outside of research and development, I'm enthusiastic about hybrid athleticism and all things sport: weightlifting, running, swimming, cycling and nutrition.
-
-I'm particularly interested in the data behind athletic performance, training optimisation and sports science.
 
 📬 Get in Touch
 📧 Email: sgrtrigg@liverpool.ac.uk
