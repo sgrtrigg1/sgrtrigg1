@@ -4,7 +4,7 @@ I'm Roy, a PhD Researcher in Net Zero Maritime Solutions at the University of Li
 
 My research focuses on contributing to a more sustainable future, bringing together technology, data and quantitative research to support the transition towards Net Zero.
 
-🚀 What I'm working on
+🚀 What I'm Working On
 🎓 PhD Research: Net Zero Maritime Solutions – University of Liverpool.
 ♻️ Industry Experience: Backend Web Application Developer at CarbonHappyWorld.
 📊 Research & Publication: Exploiting K-Scale Data for Machine Learning – developed using R.
@@ -35,8 +35,8 @@ I'm particularly interested in the data behind athletic performance, training op
 
 📬 Get in Touch
 📧 Email: sgrtrigg@liverpool.ac.uk
-✍️ Medium: https://medium.com/@roytriggs
-▶️ YouTube: https://www.youtube.com/@sgrtigg1
+✍️ Medium: medium.com/@roytriggs
+▶️ YouTube: youtube.com/@sgrtigg1
 
 ### 🛠️ Tech I Use  
 
